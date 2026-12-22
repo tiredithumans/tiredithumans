@@ -4,20 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- Deliberately NO `noindex` here, and the absence is worth stating: this
-     site is the company's public identity, it is what an Apple Developer
-     organization enrolment is verified against, and a page search engines are
-     told to forget is a page nobody can find. If you are copying patterns
-     across from a product site that carries a robots block while it is
-     pre-launch, do not bring that block with them. -->
-
 <title>Tired IT Humans — we build the tools we wish we already had</title>
 <meta name="description" content="Tired IT Humans LLC is a small software company building focused tools for people who work in IT.">
 <link rel="canonical" href="https://tiredithumans.com/">
 <meta name="theme-color" content="#14161b">
 
 <meta property="og:title" content="Tired IT Humans">
-<meta property="og:description" content="A small collective building the tools we wish we already had — for the people who keep IT running.">
+<meta property="og:description" content="Small, focused tools for the people who keep IT running.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tiredithumans.com/">
 <meta name="twitter:card" content="summary">
@@ -43,71 +36,52 @@
 
 <h1>We build the tools we wish we already had.</h1>
 
-<p class="lede">A small collective of tired IT humans — admins, engineers and tinkerers who got tired of how needlessly painful modern IT has become.</p>
+<p class="lede">We're admins, engineers and tinkerers who got tired of fighting modern IT.</p>
 
 <div class="card">
-  <p>Too much of the job is fighting the tools instead of doing the work: half-documented PowerShell, brittle scripts, portals that bury the one setting you actually need, and yet another console to babysit. We think it should be easier than that — so we build small, focused software that takes the friction out of the day, and we give most of it away.</p>
+  <p>Too much of the job is fighting the tools: half-documented PowerShell, brittle scripts, portals that bury the one setting you need. We build small, focused tools that fix that.</p>
 </div>
 
 <h2 id="work">What we build</h2>
 
-<!-- Every card here is a shipped, published tool. NOTHING on this page claims
-     availability for something that is not out yet — no store badges, no
-     "coming soon", no dates: a live page claiming a release that has not
-     happened is the one kind of wrong that costs trust rather than just
-     needing an edit. -->
 <div class="grid">
 
   <div class="product">
     <h3>azapptoolkit</h3>
     <p class="meta">Windows, macOS, Linux · Open source</p>
-    <p>A native desktop app for managing and auditing Microsoft Entra ID app registrations, enterprise applications and managed identities. It signs in as you and talks to Microsoft Graph with your own delegated permissions — no PowerShell modules, no scripting, and no service principal of its own holding tokens you cannot audit.</p>
+    <p>A desktop app for managing and auditing Microsoft Entra ID app registrations, enterprise applications and managed identities. You sign in as yourself, and it uses only your own Microsoft Graph permissions. No PowerShell, and no service principal of its own.</p>
     <p class="links"><a href="https://github.com/tiredithumans/azapptoolkit">Source</a> <a href="https://tiredithumans.github.io/azapptoolkit/">Live demo</a></p>
   </div>
 
   <div class="product">
     <h3>ninjaone-patch-toolkit</h3>
     <p class="meta">Windows, macOS, Linux · Open source</p>
-    <p>Patching operations for teams running NinjaOne. Sign in with OAuth 2.0 and PKCE, filter the fleet by organization, location, role and OS, read every pending patch per server, and export the whole compliance picture — aging, reboots, failures — to Excel.</p>
+    <p>For teams that patch with NinjaOne. Filter the fleet by organization, location, role and OS, see every pending patch on each server, and export the whole picture to Excel, including aging, reboots and failures.</p>
     <p class="links"><a href="https://github.com/tiredithumans/ninjaone-patch-toolkit">Source</a> <a href="https://tiredithumans.github.io/ninjaone-patch-toolkit/">Live demo</a></p>
   </div>
 
   <div class="product">
     <h3>crt-query</h3>
     <p class="meta">Command line&nbsp;· Windows, macOS, Linux&nbsp;· Open source</p>
-    <p>Certificate transparency from the command line. It queries the crt.sh public PostgreSQL database directly — no HTTP API, no scraping, no API key — to answer what certificates exist for a name, what is inside one of them, and what is about to expire. Output is a table, JSON, or a CSV file a scheduled job can hand to someone else.</p>
+    <p>Look up certificates from the command line. It reads the public crt.sh database directly to show which certificates exist for a name, what is inside one, and what is about to expire. Get the answer as a table, JSON or CSV.</p>
     <p class="links"><a href="https://github.com/tiredithumans/crt-query">Source</a></p>
   </div>
 
 </div>
 
-<p class="fine">More on the way.</p>
-
 <h2 id="open-source">Open source</h2>
 
-<!-- The SECOND sentence here is scoped to the two desktop tools ON PURPOSE,
-     and the scope is load-bearing rather than stylistic. "Nothing of ours in
-     the middle" is a factual claim about how a product is built, so it has to
-     be able to move in the same change as the behaviour it describes — which
-     means it covers only the products whose behaviour this page can speak for.
-     Widening it to "our software" would make this page a second, unwatched
-     copy of a claim maintained elsewhere, the failure mode of two copies being
-     that only one gets corrected. The licence sentence carries no such claim,
-     which is why it can name crt-query: it is MIT/Apache-2.0 like the rest,
-     but it is a CLI querying a public third-party database, not a desktop app
-     running under your credentials — so it belongs in the first sentence and
-     not the second. -->
-<p>The desktop tools and crt-query are released under the MIT or Apache-2.0 licences — take them, fork them, ship them. The desktop tools run on your own machine under your own credentials: there is no Tired IT Humans service in the middle, no account to create with us, and nothing of ours to trust with your tenant.</p>
+<p>All three tools are open source under MIT or Apache-2.0. Use them, fork them, ship them. The two desktop apps run on your own machine with your own credentials. Nothing of ours sits in between, and there is no account to create with us.</p>
 
-<p><a href="https://github.com/tiredithumans">Everything we have published is on GitHub →</a></p>
+<p><a href="https://github.com/tiredithumans">Our open-source code is on GitHub →</a></p>
 
 <h2 id="chair">Pull up a chair</h2>
 
-<p>Tired IT Humans is open to fellow humans who would rather fix the friction than live with it. If you have an idea for a tool — or a half-built one that needs a second pair of hands — we would like to hear about it.</p>
+<p>If you have an idea for a tool, or a half-built one that needs a second pair of hands, we'd like to hear about it.</p>
 
 <ul>
-  <li><strong>Have an idea?</strong> <a href="https://github.com/tiredithumans/tiredithumans/discussions">Start a discussion</a> and tell us what is making your IT life painful. That is where most of these start.</li>
-  <li><strong>Want to build?</strong> Fork any project, hack on it, and send a pull request. Contributions of every size are welcome.</li>
+  <li><strong>Have an idea?</strong> <a href="https://github.com/tiredithumans/tiredithumans/discussions">Start a discussion</a> and tell us what makes your IT life painful.</li>
+  <li><strong>Want to build?</strong> Fork any project and send a pull request. Any size is welcome.</li>
 </ul>
 
 <h2 id="contact">Contact</h2>
@@ -115,7 +89,7 @@
 <p><strong>Tired IT Humans LLC</strong><br>
 <a href="mailto:info@tiredithumans.com">info@tiredithumans.com</a></p>
 
-<p>One address, read by actual people. For questions about a specific tool, an issue on its GitHub repository will usually get a faster and more useful answer.</p>
+<p>For a question about one tool, open an issue on its GitHub repository. You will usually get a faster answer there.</p>
 
 <p class="fine">Microsoft, Microsoft Entra, Microsoft Graph and Excel are trademarks of Microsoft Corporation. NinjaOne is a trademark of NinjaOne, LLC. Sectigo is a trademark of Sectigo Limited, which operates crt.sh. PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada. They are used here only to identify the systems these tools work with; Tired IT Humans is not affiliated with, endorsed by, or sponsored by any of them.</p>
 
