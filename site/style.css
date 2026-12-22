@@ -1,6 +1,3 @@
-/* tiredithumans.com — one stylesheet, no build step, no JavaScript, no external
-   fonts or assets. The palette is warm graphite and amber. */
-
 :root {
     --bg: #14161b;
     --bg-raised: #1c1f27;
@@ -23,8 +20,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* The nav links are in-page anchors, so a jump lands the heading hard against
-   the top of the viewport. A scroll margin gives it air. */
 h2[id] {
     scroll-margin-top: 1.5rem;
 }
@@ -69,9 +64,6 @@ header.site .mark {
     text-decoration: none;
 }
 
-/* The mark carries its own rounded corners so it sits correctly as a favicon
-   with no container to clip it. Do not add a border-radius here — it would
-   round an already-rounded shape and flatten the corners twice. */
 header.site .mark img {
     display: block;
     width: 30px;
@@ -85,8 +77,6 @@ header.site nav {
     font-size: 0.95rem;
 }
 
-/* Decorative: the wordmark is beside it in the header and the company name is
-   spelled out directly beneath it, so announcing the image would be noise. */
 .hero-mark {
     display: block;
     width: 88px;
@@ -94,10 +84,6 @@ header.site nav {
     margin: 0 0 1.25rem;
 }
 
-/* The legal entity name, exactly as filed. It is the eyebrow rather than a
-   footnote because this page doubles as the organization's verifiable public
-   identity — Apple, Google and D&B all check the name against their records,
-   and a name that only appears in a copyright line is one an eye can miss. */
 .kicker {
     margin: 0 0 0.6rem;
     font-size: 0.82rem;
@@ -149,9 +135,6 @@ a:hover {
     color: var(--accent-hi);
 }
 
-/* The dark background swallows the default focus ring in most browsers, and a
-   keyboard user losing their place on a page this short has nothing to
-   navigate by. */
 a:focus-visible {
     outline: 2px solid var(--accent-hi);
     outline-offset: 3px;
@@ -182,24 +165,16 @@ strong {
     margin-bottom: 0;
 }
 
-/* Products. One grid of equal cards: nothing here outranks anything else, so
-   the published tools sit beside each other at the same weight. */
 .product {
     background: var(--bg-raised);
     border: 1px solid var(--rule);
     border-radius: 14px;
     padding: 1.25rem 1.4rem;
     margin: 1.25rem 0;
-    /* Column flex so the link row can be pushed to the bottom edge: the grid
-       stretches side-by-side cards to a common height, and without this the
-       links float wherever the shorter description happens to end. */
     display: flex;
     flex-direction: column;
 }
 
-/* A flex container does not collapse its children's margins, so the spacing
-   inside a product card is stated once, explicitly, rather than left to the
-   arithmetic of two adjacent margins. */
 .product > * {
     margin-top: 0;
 }
@@ -246,8 +221,6 @@ strong {
     margin: 0;
 }
 
-/* Trademark attribution and the small asides. Present because they have to be;
-   sized so they do not compete with the copy above them. */
 p.fine {
     margin-top: 1.25rem;
     font-size: 0.85rem;
